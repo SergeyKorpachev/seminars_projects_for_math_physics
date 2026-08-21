@@ -1,2 +1,5 @@
 # seminars_projects_for_math_physics
-Seminars and projects for math physics students
+
+Here are some potential research projects, student projects, and seminars in mathematics and physics.
+
+A quick heads-up: the logic in some of the tasks and conditions might not be perfectly accurate - double-check everything :)
